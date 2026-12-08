@@ -9,7 +9,7 @@
 
 <h2 align="left"> Sobre Mim </h2>
 <p align="left">🎓 Estudante de Análise e Desenvolvimento de Sistemas desde Jan/2025, procurando atuar como Engenheiro de Dados. <br>
-🎨 Dedico meu tempo estudando sobre assuntos de interesse, mesmo que complexos como arquitetura IBM Z. 
+🎨 Dedico meu tempo estudando sobre assuntos de interesse, mesmo que complexos como programação competitiva e IBM Z. 
 
 ♟ Eu gosto de jogos, principalmente os difíceis (🎼 Geometry Dash). <br>
 ⚽ Adoro assistir animes e futebol (Corinthiano desde o berço). <br>
@@ -33,19 +33,14 @@
 
 <h2 align="center"> Ferramentas </h2>
 <div align="center">
- <img src="https://skillicons.dev/icons?i=git,github,c,python" />
+ <img src="https://skillicons.dev/icons?i=git,github,c,python,java,linux,postgresql" />
   <br>
-</div>
-
-<h2 align="center"> Atualmente estudando</h2>
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite" />
-<div align="center">
 </div>
 
 <h2 align="center"> Minhas certificações</h2>
 <div align= "center">
   <a href="https://www.credly.com/badges/1436429e-a599-465b-b673-a15611c8575d/public_url">
-    <img src="ibmz101.png" height="200" width="200">
+    <img src="ibmz101.png" height="150" width="150">
   </a>
   &nbsp;
   &nbsp;
@@ -53,7 +48,7 @@
   &nbsp;
   
   <a href="https://www.credly.com/badges/74842d7d-e43f-430e-afcd-e9640f46f99c/public_url">
-    <img src="ibm-z-os-mainframe-practitioner.png" height="200" width="200">
+    <img src="ibm-z-os-mainframe-practitioner.png" height="150" width="150">
   </a>
 </div>
 
